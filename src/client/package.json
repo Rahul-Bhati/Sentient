@@ -62,7 +62,7 @@
 		"three": "latest",
 		"tsparticles": "^3.8.1",
 		"typewriter-effect": "^2.22.0",
-		"uuid": "^9.0.0",
+		"uuid": "^14.0.0",
 		"vis-network": "^9.1.9",
 		"web-push": "^3.6.7",
 		"webrtc-adapter": "^9.0.1"
